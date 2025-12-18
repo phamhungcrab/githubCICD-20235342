@@ -2,7 +2,7 @@ const express = require("express");
 const app = express();
 
 app.get("/", async (req, res) => {
-    res.status(200).send("Xin chào bạn PHAM NGOC HUNG 20235342");
+    res.status(200).send("Xin chào bạn PHAM NGOC HUNG 20235342 hi");
 });
 
 // Start server

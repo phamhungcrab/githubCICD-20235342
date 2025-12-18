@@ -34,7 +34,7 @@ jobs:
           context: .
           file: Dockerfile
           push: true
-          tags: hung20235342/it4409-ex4-cicd-docker:staging
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/it4409-ex4-cicd-docker:staging
 
   deploy:
     name: Deploy to Server
